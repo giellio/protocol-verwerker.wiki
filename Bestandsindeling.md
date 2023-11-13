@@ -1,4 +1,3 @@
-# Bestandsindeling
 [Een voorbeeld indeling](https://docs.google.com/spreadsheets/d/1mgYn8GIScZ3Nsw4o9uBif5DPTcEFzcKIeWr2ZFE9cBg/edit?usp=sharing) van het bestand dat ingevoegd wordt. In het bestand is een voorbeeld gegeven en een blad met het absoluut minimale.
 
 ## Eisen
