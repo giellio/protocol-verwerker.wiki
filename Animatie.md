@@ -1,0 +1,1 @@
+De animatie laat zien welke stappen het pogramma doorloopt. Echter duurt het veel langer voordat het programma klaar is, zeker met meerdere bestanden.
